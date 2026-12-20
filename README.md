@@ -27,6 +27,8 @@
 
 ## Skills for Claude Code & Codex
 
+[Install skills and MCP together / Установить навыки вместе с MCP](https://github.com/kaicex/tentek-plugins/tree/main/plugins/tentek-publisher) · Claude Code & Codex. Choose this plugin or the standalone skills below to avoid duplicate setup.
+
 [Подключите расширение и MCP / Set up the extension and MCP](https://tentekposter.ru?utm_source=github&utm_medium=skills&utm_campaign=tentek-poster-releases).
 Скопируйте папку выбранного навыка целиком в `.claude/skills/` (Claude Code) или `.agents/skills/` (Codex) в корне проекта. Откройте новую сессию в проекте. Навык задаёт порядок действий, данные и инструменты предоставляет MCP.
 
