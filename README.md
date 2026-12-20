@@ -25,6 +25,18 @@
 
 ---
 
+## Skills for Claude Code & Codex
+
+[Подключите расширение и MCP / Set up the extension and MCP](https://tentekposter.ru?utm_source=github&utm_medium=skills&utm_campaign=tentek-poster-releases).
+Скопируйте папку выбранного навыка целиком в `.claude/skills/` (Claude Code) или `.agents/skills/` (Codex) в корне проекта. Откройте новую сессию в проекте. Навык задаёт порядок действий, данные и инструменты предоставляет MCP.
+
+Copy the selected folder into [Claude Code](https://code.claude.com/docs/en/skills) (`.claude/skills/`) or [Codex](https://developers.openai.com/codex/skills/) (`.agents/skills/`) in your project. Start a new session with the MCP connected.
+
+- [Кросспостинг статей](skills/poster-crosspost/SKILL.md) · `/poster-crosspost` / `$poster-crosspost` — Подготовь версии моего кейса для vc.ru и Дзена, покажи обе в чате.
+- [Черновик статьи](skills/poster-article/SKILL.md) · `/poster-article` / `$poster-article` — Собери из заметок статью для vc.ru и выдели вопросы, которые нужно уточнить до сохранения.
+- [Адаптация лонгрида](skills/poster-repurpose/SKILL.md) · `/poster-repurpose` / `$poster-repurpose` — Сделай из статьи короткий пост для Сетки. Оставь один пример и ссылку на оригинал.
+<!-- skills-end -->
+
 ## Попробуйте на одной статье
 
 > Подготовь из этого текста черновик для vc.ru. Сохрани подзаголовки, добавь обложку и дай ссылку на проверку. Не публикуй.
