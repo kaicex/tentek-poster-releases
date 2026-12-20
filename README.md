@@ -1,16 +1,17 @@
 <p align="center">
-  <a href="https://tentekposter.ru"><img src="assets/marquee.jpg" alt="Tentek Poster — MCP-сервер для Claude, который публикует ваши статьи" width="100%"></a>
+  <a href="https://tentekposter.ru?utm_source=github&utm_medium=referral&utm_campaign=tentek-poster-releases"><img src="assets/marquee.jpg" alt="Tentek Poster — MCP-сервер для Claude, который публикует ваши статьи" width="100%"></a>
 </p>
 
-<h1 align="center">Tentek Poster</h1>
+<h1 align="center">Tentek Poster · MCP для Claude и Codex</h1>
 
 <p align="center">
-  <b>MCP-сервер для Claude: пишете в Claude — статья выходит на vc.ru, Хабре, Дзене и ещё пяти площадках.</b><br>
+  <b>Готовьте черновики и публикуйте статьи на vc.ru, Хабре, Дзене и ещё пяти площадках прямо из чата.</b><br>
   Без паролей и API-ключей: публикует через ваш браузер, где вы уже вошли.
 </p>
 
 <p align="center">
-  <a href="https://tentekposter.ru"><b>Сайт</b></a> ·
+  <a href="https://tentekposter.ru?utm_source=github&utm_medium=referral&utm_campaign=tentek-poster-releases"><b>Сайт</b></a> ·
+  <a href="https://chromewebstore.google.com/detail/ligofcljddclhdbjjnifknimjlmihhhm?utm_source=github&utm_medium=referral&utm_campaign=tentek-poster-releases"><b>Установить в Chrome</b></a> ·
   <a href="https://github.com/kaicex/tentek-poster-releases/releases/latest/download/tentek-poster.mcpb"><b>Скачать для Claude Desktop</b></a> ·
   <a href="https://www.npmjs.com/package/tentek-poster">npm</a> ·
   <a href="https://t.me/kaicex">Поддержка в Telegram</a>
@@ -24,13 +25,11 @@
 
 ---
 
-## Зачем
+## Попробуйте на одной статье
 
-Статья готова, а дальше — по очереди открыть каждую площадку, вставить текст, заново оформить заголовки,
-картинки и теги. Восемь площадок — восемь одинаковых ручных публикаций.
+> Подготовь из этого текста черновик для vc.ru. Сохрани подзаголовки, добавь обложку и дай ссылку на проверку. Не публикуй.
 
-С Tentek Poster вы просто пишете Claude: **«Опубликуй эту статью на vc.ru и Хабре»**. Claude создаёт
-черновики, оформляет текст по правилам каждой площадки и публикует — в ваших собственных аккаунтах.
+Проверьте результат в редакторе площадки. Затем попросите адаптировать вступление для Дзена или заменить обложку в первом черновике.
 
 <p align="center">
   <img src="assets/slide-1.jpg" alt="Пишете в Claude — публикуется везде" width="49%">
@@ -68,7 +67,7 @@ vc.ru, Хабр, Дзен и другие площадки
 
 ## Установка
 
-**1. Подключите сервер к Claude**
+**1. Подключите MCP-сервер к своему клиенту**
 
 - **Claude Desktop** — скачайте [tentek-poster.mcpb](https://github.com/kaicex/tentek-poster-releases/releases/latest/download/tentek-poster.mcpb)
   и откройте файл двойным кликом. Claude Desktop установит сервер сам.
@@ -80,12 +79,18 @@ vc.ru, Хабр, Дзен и другие площадки
 
   и перезапустите Claude Code.
 
-**2. Поставьте расширение Tentek Poster** в Chrome или Яндекс Браузер и войдите на площадки, где хотите публиковать.
+- **Codex CLI** — выполните в терминале и откройте новую сессию.
+
+  ```bash
+  codex mcp add tentek-poster -- npx -y tentek-poster
+  ```
+
+**2. Установите [расширение Tentek Poster](https://chromewebstore.google.com/detail/ligofcljddclhdbjjnifknimjlmihhhm?utm_source=github&utm_medium=referral&utm_campaign=tentek-poster-releases)** в Chrome или Яндекс Браузер и войдите на площадки, где хотите публиковать.
 В окне расширения у каждой площадки виден ваш аккаунт.
 
-**3. Попросите Claude** — например, «Опубликуй эту статью на vc.ru и Хабре» или «Поправь заголовок в черновике на Дзене».
+**3. Проверьте подключение.** Попросите показать доступные площадки. Бесплатно можно выбрать две, в PRO доступны все восемь.
 
-Подробная инструкция — на [tentekposter.ru](https://tentekposter.ru).
+Подробная инструкция — на [tentekposter.ru](https://tentekposter.ru?utm_source=github&utm_medium=referral&utm_campaign=tentek-poster-releases).
 
 <p align="center">
   <img src="assets/slide-5.jpg" alt="Готово. Опубликовано везде" width="70%">
@@ -103,7 +108,7 @@ vc.ru, Хабр, Дзен и другие площадки
 Напрямую на сами площадки. Сервер работает на вашем компьютере.
 
 **Это работает только с Claude?**
-С любым клиентом MCP. Проверено на Claude Desktop и Claude Code.
+Можно подключить и Codex CLI. Команда есть в разделе установки.
 
 ## Об этом репозитории
 
@@ -118,11 +123,19 @@ vc.ru, Хабр, Дзен и другие площадки
 <details>
 <summary>English</summary>
 
-**Tentek Poster** is an MCP server for Claude that publishes your articles to Russian-language platforms —
-vc.ru, DTF, Dzen, Pikabu, TenChat, Setka, Habr and Teletype — straight from a chat with Claude.
+**Tentek Poster** is an MCP server for Claude and Codex that publishes your articles to Russian-language platforms —
+vc.ru, DTF, Dzen, Pikabu, TenChat, Setka, Habr and Teletype — straight from your chat.
 It works through your own browser session via a Chrome extension: no passwords or API keys.
 
+Install the [browser extension](https://chromewebstore.google.com/detail/ligofcljddclhdbjjnifknimjlmihhhm?utm_source=github&utm_medium=referral&utm_campaign=tentek-poster-releases) and sign in to your publishing platforms. Two platforms are included for free.
+
 Install for Claude Desktop: download [tentek-poster.mcpb](https://github.com/kaicex/tentek-poster-releases/releases/latest/download/tentek-poster.mcpb) and double-click it.
+For Codex CLI: `codex mcp add tentek-poster -- npx -y tentek-poster`.
+
 For Claude Code: `claude mcp add --scope user tentek-poster -- npx -y tentek-poster`.
-More at [tentekposter.ru](https://tentekposter.ru).
+More at [tentekposter.ru](https://tentekposter.ru?utm_source=github&utm_medium=referral&utm_campaign=tentek-poster-releases).
 </details>
+
+---
+
+[**Tentek**](https://github.com/kaicex/tentek-tools)  ·  [Wordstat Bridge](https://github.com/kaicex/wordstat-bridge)  ·  [Image Generator for Claude](https://github.com/kaicex/tentek-image-releases)
